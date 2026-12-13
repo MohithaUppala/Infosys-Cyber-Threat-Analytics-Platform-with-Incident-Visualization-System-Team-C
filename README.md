@@ -27,7 +27,7 @@ As cyber threats continue to grow worldwide, data-driven analysis has become ess
 ## 🗂️ Project Files
 This repository contains the Power BI project, individual team member submissions, and the final team deliverables.<br>
 **Global Cybersecurity Threats(dataset processed)** — Interactive Power BI report for exploring cybersecurity incidents from 2015 to 2024, including financial losses, affected users, and incident resolution times. Open it in Power BI Desktop.<br>
--**Team-C Reports** — Individual PDF reports submitted by Team C members.<br>
+**Team-C Reports** — Individual PDF reports submitted by Team C members.<br>
 -**Team-C Presentations** — Presentation files prepared by Team C members.<br>
 -**Team Final Report**— Combined team report covering the project objectives, methodology, dashboard design, and findings.<br>
 -**Team Final Presentation** — Final team slide deck summarizing the project, dashboards, and key findings.<br>
@@ -35,12 +35,12 @@ This repository contains the Power BI project, individual team member submission
 -**LICENSE** — MIT License terms for the repository.<br>
 ## 🚀Key Features
 
-**Interactive Power BI Dashboards** — Explore global cybersecurity incidents from 2015 to 2024 and filter the data by year, country, industry, and attack type.<br>
-**Incident Impact Tracking** — Monitor total incidents, financial losses, affected users, and average incident resolution time through KPI cards.<br>
-**Threat and Vulnerability Analysis** — Compare attack types, attack sources, and vulnerabilities to see which are associated with the greatest impact across industries.<br>
-**Incident Prioritization** — Compare attack types by frequency, average financial loss, and average resolution time to identify where to focus response efforts.<br>
-**Vulnerability and Defense Analysis** — Explore which vulnerabilities are associated with higher losses and compare average resolution times by defense mechanism.<br>
-**Geographic Risk Analysis** — Use country-level maps to see where incidents occurred and compare their impact across countries.<br>
+`**Interactive Power BI Dashboards**` — Explore global cybersecurity incidents from 2015 to 2024 and filter the data by year, country, industry, and attack type.<br>
+`**Incident Impact Tracking**` — Monitor total incidents, financial losses, affected users, and average incident resolution time through KPI cards.<br>
+`**Threat and Vulnerability Analysis**` — Compare attack types, attack sources, and vulnerabilities to see which are associated with the greatest impact across industries.<br>
+`**Incident Prioritization**` — Compare attack types by frequency, average financial loss, and average resolution time to identify where to focus response efforts.<br>
+`**Vulnerability and Defense Analysis**` — Explore which vulnerabilities are associated with higher losses and compare average resolution times by defense mechanism.<br>
+`**Geographic Risk Analysis**` — Use country-level maps to see where incidents occurred and compare their impact across countries.<br>
 ## 🛠️ Tools & Technologies 
 
 **Microsoft Power BI** – Dashboard creation and data visualization<br>
