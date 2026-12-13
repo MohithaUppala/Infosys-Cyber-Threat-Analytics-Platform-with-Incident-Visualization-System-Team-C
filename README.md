@@ -35,12 +35,12 @@ This repository contains the Power BI project, individual team member submission
 -**LICENSE** — MIT License terms for the repository.<br>
 ## 🚀Key Features
 
-`**Interactive Power BI Dashboards**` — Explore global cybersecurity incidents from 2015 to 2024 and filter the data by year, country, industry, and attack type.<br>
-`**Incident Impact Tracking**` — Monitor total incidents, financial losses, affected users, and average incident resolution time through KPI cards.<br>
-`**Threat and Vulnerability Analysis**` — Compare attack types, attack sources, and vulnerabilities to see which are associated with the greatest impact across industries.<br>
-`**Incident Prioritization**` — Compare attack types by frequency, average financial loss, and average resolution time to identify where to focus response efforts.<br>
-`**Vulnerability and Defense Analysis**` — Explore which vulnerabilities are associated with higher losses and compare average resolution times by defense mechanism.<br>
-`**Geographic Risk Analysis**` — Use country-level maps to see where incidents occurred and compare their impact across countries.<br>
+**Interactive Power BI Dashboards** — Explore global cybersecurity incidents from 2015 to 2024 and filter the data by year, country, industry, and attack type.<br>
+**Incident Impact Tracking** — Monitor total incidents, financial losses, affected users, and average incident resolution time through KPI cards.<br>
+**Threat and Vulnerability Analysis** — Compare attack types, attack sources, and vulnerabilities to see which are associated with the greatest impact across industries.<br>
+**Incident Prioritization** — Compare attack types by frequency, average financial loss, and average resolution time to identify where to focus response efforts.<br>
+**Vulnerability and Defense Analysis** — Explore which vulnerabilities are associated with higher losses and compare average resolution times by defense mechanism.<br>
+**Geographic Risk Analysis** — Use country-level maps to see where incidents occurred and compare their impact across countries.<br>
 ## 🛠️ Tools & Technologies 
 
 **Microsoft Power BI** – Dashboard creation and data visualization<br>
