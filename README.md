@@ -1,7 +1,7 @@
 # 🚀Cyber Threat Analytics Platform with Incident Visualization System
 Cyber Threat Analytics Platform with Incident Visualization System is a Power BI-based project that analyzes global cybersecurity threats from 2015–2024.
 It cleans and transforms raw data using Power Query to ensure accurate analysis.Interactive dashboards and KPI cards visualize attack trends, financial losses, affected users, and target industries.The project helps identify cyber threat patterns and supports data-driven security decision-making.
-It demonstrates the use of Power BI for business intelligence, data visualization, and cybersecurity analytics.
+It demonstrates the use of Power BI for business intelligence, data visualization, and cybersecurity analytics.<br>
 Infosys Springboard Virtual Internship 7.0
 
 
@@ -33,44 +33,44 @@ This repository contains the Power BI project, individual team member submission
 - **LICENSE** — MIT License terms for the repository.<br>
 ## 🚀Key Features
 
-**Interactive Power BI Dashboards** — Explore global cybersecurity incidents from 2015 to 2024 and filter the data by year, country, industry, and attack type.<br>
-**Incident Impact Tracking** — Monitor total incidents, financial losses, affected users, and average incident resolution time through KPI cards.<br>
-**Threat and Vulnerability Analysis** — Compare attack types, attack sources, and vulnerabilities to see which are associated with the greatest impact across industries.<br>
-**Incident Prioritization** — Compare attack types by frequency, average financial loss, and average resolution time to identify where to focus response efforts.<br>
-**Vulnerability and Defense Analysis** — Explore which vulnerabilities are associated with higher losses and compare average resolution times by defense mechanism.<br>
-**Geographic Risk Analysis** — Use country-level maps to see where incidents occurred and compare their impact across countries.<br>
+- **Interactive Power BI Dashboards** — Explore global cybersecurity incidents from 2015 to 2024 and filter the data by year, country, industry, and attack type.<br>
+- **Incident Impact Tracking** — Monitor total incidents, financial losses, affected users, and average incident resolution time through KPI cards.<br>
+- **Threat and Vulnerability Analysis** — Compare attack types, attack sources, and vulnerabilities to see which are associated with the greatest impact across industries.<br>
+- **Incident Prioritization** — Compare attack types by frequency, average financial loss, and average resolution time to identify where to focus response efforts.<br>
+- **Vulnerability and Defense Analysis** — Explore which vulnerabilities are associated with higher losses and compare average resolution times by defense mechanism.<br>
+- **Geographic Risk Analysis** — Use country-level maps to see where incidents occurred and compare their impact across countries.<br>
 ## 🛠️ Tools & Technologies 
 
-**Microsoft Power BI** – Dashboard creation and data visualization<br>
-**Power Query Editor** – Data cleaning and preprocessing<br>
-**DAX (Data Analysis Expressions)** – Calculated columns, measures, and KPIs<br>
-**Kaggle** – Cybersecurity dataset source<br>
-**Power BI Desktop** – Report development<br>
-**Power BI Service** – Dashboard publishing and sharing<br>
-**Git & GitHub** – Version control and project hosting<br>
+- **Microsoft Power BI** – Dashboard creation and data visualization<br>
+- **Power Query Editor** – Data cleaning and preprocessing<br>
+- **DAX (Data Analysis Expressions)** – Calculated columns, measures, and KPIs<br>
+- **Kaggle** – Cybersecurity dataset source<br>
+- **Power BI Desktop** – Report development<br>
+- **Power BI Service** – Dashboard publishing and sharing<br>
+- **Git & GitHub** – Version control and project hosting<br>
 
 ## 👥 Team Learnings & Outcomes
 ### 🔧 Technical Skills
 
-**Data Cleaning with Power Query** — Removed duplicates, handled missing values, and corrected column data types.<br>
-**Power BI Data Modeling** — Organized cybersecurity incident data and built table relationships to support filtering and analysis.<br>
-**DAX Calculations** — Created measures for total incidents, total financial loss, total affected users, and average incident resolution time.<br>
-**Interactive Dashboard Design** — Built dashboards with KPI cards, slicers, maps, and charts to explore incidents by year, country, industry, and attack type.<br>
-**Cybersecurity Data Analysis** — Compared attack frequency, financial impact, and resolution time to identify which incident types warranted closer attention.<br>
+- **Data Cleaning with Power Query** — Removed duplicates, handled missing values, and corrected column data types.<br>
+- **Power BI Data Modeling** — Organized cybersecurity incident data and built table relationships to support filtering and analysis.<br>
+- **DAX Calculations** — Created measures for total incidents, total financial loss, total affected users, and average incident resolution time.<br>
+- **Interactive Dashboard Design** — Built dashboards with KPI cards, slicers, maps, and charts to explore incidents by year, country, industry, and attack type.<br>
+- **Cybersecurity Data Analysis** — Compared attack frequency, financial impact, and resolution time to identify which incident types warranted closer attention.<br>
 ### 💡 Soft Skills
 
-**Teamwork** — Coordinated dashboard development, report writing, and presentation preparation with Team C members.<br>
-**Problem-Solving** — Investigated issues with data and visuals, tested fixes, and checked that the dashboards displayed the intended results.<br>
-**Communication** — Explained dashboard findings in clear language and used charts to show how cybersecurity incidents affected different industries.<br>
-**Time Management** — Prioritized dashboard, report, and presentation tasks to meet project milestones.<br>
-**Attention to Detail** — Checked chart labels, units, and report formatting for consistency across the team’s deliverables.<br>
+- **Teamwork** — Coordinated dashboard development, report writing, and presentation preparation with Team C members.<br>
+- **Problem-Solving** — Investigated issues with data and visuals, tested fixes, and checked that the dashboards displayed the intended results.<br>
+- **Communication** — Explained dashboard findings in clear language and used charts to show how cybersecurity incidents affected different industries.<br>
+- **Time Management** — Prioritized dashboard, report, and presentation tasks to meet project milestones.<br>
+- **Attention to Detail** — Checked chart labels, units, and report formatting for consistency across the team’s deliverables.<br>
 ## 📈 Future Enhancements
 
-**Automated Data Refresh** — Schedule updates so the Power BI dashboards include newly available cybersecurity incident records.<br>
-**Anomaly Detection** — Flag unusual spikes in incident counts, financial losses, or resolution times for further review.<br>
-**Incident Forecasting** — Use historical data to estimate future incident volumes and help teams plan response resources.<br>
-**Risk Scoring** — Combine incident frequency, financial loss, affected users, and resolution time into a score for comparing risks across attack types and industries.<br>
-**Detailed Drill-Through Pages** — Let users select a country, industry, or attack type and open a dedicated page with its trends, vulnerabilities, and defense mechanisms.<br>
+- **Automated Data Refresh** — Schedule updates so the Power BI dashboards include newly available cybersecurity incident records.<br>
+- **Anomaly Detection** — Flag unusual spikes in incident counts, financial losses, or resolution times for further review.<br>
+- **Incident Forecasting** — Use historical data to estimate future incident volumes and help teams plan response resources.<br>
+- **Risk Scoring** — Combine incident frequency, financial loss, affected users, and resolution time into a score for comparing risks across attack types and industries.<br>
+- **Detailed Drill-Through Pages** — Let users select a country, industry, or attack type and open a dedicated page with its trends, vulnerabilities, and defense mechanisms.<br>
 ## 🏁 Conclusion
 The Cyber Threat Analytics Platform with Incident Visualization System successfully transforms raw cybersecurity data from 2015–2024 into meaningful insights through interactive Power BI dashboards.<br>
 
