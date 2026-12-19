@@ -24,13 +24,13 @@ As cyber threats continue to grow worldwide, data-driven analysis has become ess
 - Enable data-driven decision-making through KPIs and visual analytics.
 ## 🗂️ Project Files
 This repository contains the Power BI project, individual team member submissions, and the final team deliverables.<br>
-**Global Cybersecurity Threats(dataset processed)** — Interactive Power BI report for exploring cybersecurity incidents from 2015 to 2024, including financial losses, affected users, and incident resolution times. Open it in Power BI Desktop.<br>
-**Team-C Reports** — Individual PDF reports submitted by Team C members.<br>
--**Team-C Presentations** — Presentation files prepared by Team C members.<br>
--**Team Final Report**— Combined team report covering the project objectives, methodology, dashboard design, and findings.<br>
--**Team Final Presentation** — Final team slide deck summarizing the project, dashboards, and key findings.<br>
--**README.md**— Project overview and guide to the repository.<br>
--**LICENSE** — MIT License terms for the repository.<br>
+- **Global Cybersecurity Threats(dataset processed)** — Interactive Power BI report for exploring cybersecurity incidents from 2015 to 2024, including financial losses, affected users, and incident resolution times. Open it in Power BI Desktop.<br>
+- **Team-C Reports** — Individual PDF reports submitted by Team C members.<br>
+- **Team-C PPTs** — Presentation files prepared by Team C members.<br>
+- **Team Final Report**— Combined team report covering the project objectives, methodology, dashboard design, and findings.<br>
+- **Team Final PPT** — Final team slide deck summarizing the project, dashboards, and key findings.<br>
+- **README.md**— Project overview and guide to the repository.<br>
+- **LICENSE** — MIT License terms for the repository.<br>
 ## 🚀Key Features
 
 **Interactive Power BI Dashboards** — Explore global cybersecurity incidents from 2015 to 2024 and filter the data by year, country, industry, and attack type.<br>
