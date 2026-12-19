@@ -4,8 +4,6 @@ It cleans and transforms raw data using Power Query to ensure accurate analysis.
 It demonstrates the use of Power BI for business intelligence, data visualization, and cybersecurity analytics.
 Infosys Springboard Virtual Internship 7.0
 
-**Batch** : 04 <br>
-**Team** : Team C <br>
 
 ## 📌 Project Overview
 
@@ -74,27 +72,15 @@ This repository contains the Power BI project, individual team member submission
 **Risk Scoring** — Combine incident frequency, financial loss, affected users, and resolution time into a score for comparing risks across attack types and industries.<br>
 **Detailed Drill-Through Pages** — Let users select a country, industry, or attack type and open a dedicated page with its trends, vulnerabilities, and defense mechanisms.<br>
 ## 🏁 Conclusion
+The Cyber Threat Analytics Platform with Incident Visualization System successfully transforms raw cybersecurity data from 2015–2024 into meaningful insights through interactive Power BI dashboards.<br>
 
+The project enables users to analyze cyberattack patterns, financial losses, affected industries, vulnerabilities, and incident resolution times.<br>
 
-### Project Summary
+By integrating Power Query, DAX, and advanced data visualization techniques, the platform simplifies complex cybersecurity data and supports informed decision-making.<br>
 
-The Cyber Threat Analytics Platform analyzes global cybersecurity incident records from 2015 to 2024.<br>
-The dataset was cleaned using Power Query and organized in Power BI for analysis.<br>
-The report brings together information on attack types, vulnerabilities, defense mechanisms, and incident impact.<br>
-Users can filter the data by year, country, industry, and attack type to explore specific patterns.<br>
+This project enhanced our technical, analytical, problem-solving, and teamwork skills through practical experience in business intelligence and cybersecurity analytics.<br>
 
-### Key Achievements
-
-The project delivered seven interactive Power BI dashboards for exploring cybersecurity risks and incident impacts.<br>
-DAX measures summarize total incidents, total financial loss, total affected users, and average resolution time.<br>
-Maps and trend charts show how incident impact varies across countries and years.<br>
-A decomposition tree lets users break down financial losses by vulnerability, attack type, industry, and year.<br>
-### Project Importance
-
-The dashboards help users identify which industries recorded the highest financial losses and which attack types took longer to resolve.<br>
-Comparing incident frequency with financial impact helps highlight costly attack types that occur less often.<br>
-Reviewing resolution times alongside defense mechanisms can help teams decide where to investigate response delays.<br>
-These insights provide a starting point for prioritizing risks and planning incident response.<br>
+Overall, the project demonstrates the importance of data-driven approaches in understanding cyber threats, identifying potential risks, and supporting effective cybersecurity strategies.<br>
 ## 💬 Contributors
 Mohitha Uppala <br>
 Sourabh Sisodia<br>
